@@ -23,5 +23,5 @@ require (
 	github.com/tdrn-org/go-trace v0.0.2
 	go.opentelemetry.io/otel/trace v1.48.0
 	golang.org/x/crypto v0.61.0
-	golang.org/x/net v0.64.0
+	golang.org/x/net v0.65.0
 )
