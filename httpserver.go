@@ -43,7 +43,7 @@ type Instance struct {
 // Listen creates a new http server instance listening on the given address.
 //
 // See [net.Listen] for parameter semantics.
-func Listen(ctx context.Context, network string, address string, options ...OptionSetter) (*Instance, error) {
+func Listen(ctx context.Context, network, address string, options ...OptionSetter) (*Instance, error) {
 	server := &Instance{}
 	listenConfig := &net.ListenConfig{}
 	// Apply all options
@@ -87,7 +87,7 @@ func Listen(ctx context.Context, network string, address string, options ...Opti
 }
 
 // MustListen invokes [Listen] and panics in case of any error.
-func MustListen(ctx context.Context, network string, address string) *Instance {
+func MustListen(ctx context.Context, network, address string) *Instance {
 	server, err := Listen(ctx, network, address)
 	if err != nil {
 		panic(err)
