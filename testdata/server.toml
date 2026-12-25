@@ -1,0 +1,10 @@
+address = "localhost:0"
+protocol = "https"
+cert_file = ""
+key_file = ""
+public_url = ""
+trusted_proxies = [ "::1/128" ]
+trusted_headers = [ "X-Forwarded-For" ]
+allowed_origins = [ "mydomain.net" ]
+access_log = "stdout"
+access_log_size_limit = 0
